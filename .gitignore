@@ -1,0 +1,19 @@
+# Secrets
+.env
+# Données lourdes ou personnelles (ne jamais publier : dirigeants = données personnelles)
+*.zip
+*.pkl
+*.complet
+*.tsv
+*.txt.inf2.pkl
+PS_LibreAcces_*
+out/
+work/
+enrichment/*.json
+enrichment/*.jsonl
+# Environnements / caches
+api_venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
