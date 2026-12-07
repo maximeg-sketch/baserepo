@@ -55,7 +55,10 @@ class Lead(BaseModel):
     ville: str = ""
 
 FIELDS = ["siret", "siren", "segment", "raison_sociale", "enseigne", "adresse", "code_postal", "ville", "forme_juridique",
-          "type_entite", "date_creation_etab", "anciennete_ans", "effectif", "site_web", "telephone", "email", "naf_rev2"]
+          "type_entite", "date_creation_etab", "anciennete_ans", "effectif", "site_web", "telephone", "email", "naf_rev2",
+          "code_insee_commune", "departement", "est_siege", "lat", "lon",
+          "prenom_dirigeant", "nom_dirigeant", "nom_naissance_dirigeant", "annee_naissance_dirigeant",
+          "qualite_dirigeant", "nb_dirigeants", "autres_dirigeants", "contact_source"]
 
 def score_one(r, lead, tel, dom, cp, ville):
     s, why = 50, ["nom+prenom"]

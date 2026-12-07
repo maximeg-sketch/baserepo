@@ -26,7 +26,7 @@ flowchart LR
 `fiable` (score ≥ 75), `probable` (≥ 60), `ambigu` (plusieurs candidats proches), `faible`, `aucun_match`. Seuls fiable/probable renvoient les champs `inst_*`.
 
 ## Champs personnalisés Zoho CRM à créer (module Leads)
-`inst_siret`, `inst_siren`, `inst_raison_sociale`, `inst_enseigne`, `inst_adresse`, `inst_code_postal`, `inst_ville`, `inst_forme_juridique`, `inst_type_entite`, `inst_date_creation_etab`, `inst_effectif`, `inst_site_web`, `match_statut`, `match_score`, `match_details`.
+`inst_siret`, `inst_siren`, `inst_raison_sociale`, `inst_enseigne`, `inst_adresse`, `inst_code_postal`, `inst_ville`, `inst_forme_juridique`, `inst_type_entite`, `inst_lat`, `inst_lon`, `inst_prenom_dirigeant`, `inst_nom_dirigeant`, `inst_qualite_dirigeant`, `inst_date_creation_etab`, `inst_effectif`, `inst_site_web`, `match_statut`, `match_score`, `match_details`.
 
 ## Hébergement
 Serveur en UE (Scaleway, OVH, Hetzner), HTTPS, `ENRICH_API_KEY` secrète. Mise à jour mensuelle : reconstruire le CSV puis redémarrer l'API.
